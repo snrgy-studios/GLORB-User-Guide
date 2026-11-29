@@ -9,33 +9,32 @@ title: DMX Control Guide
 
 # DMX Control Guide
 
-> **Important:** Before proceeding, make sure your GLORB is running the [latest firmware](/firmware). With the latest release, you can optionally disable the Bluetooth Control module for a smoother DMX output, since it interferes with realtime light control due to WiFi sleep requirements.
+> **Important:** Before you start, make sure your GLORB is running the [latest firmware](/firmware). It lets you disable the Bluetooth Control module for smoother DMX output. Bluetooth requires WiFi sleep, which interferes with realtime light control.
 
 ## Overview
-The GLORB is built using [WLED](https://kno.wled.ge/) firmware, which supports various protocols for realtime light control from computers and light interfaces. 
+The GLORB is built on [WLED](https://kno.wled.ge/) firmware, which supports several protocols for realtime light control from computers and lighting interfaces. 
 
-This guide will show you how to set up remote DMX control on your GLORB!
+This guide shows you how to set up DMX control over WiFi, using E1.31 or Art-Net.
 
 ## Configuring DMX (E1.31/Art-Net)
 
 1. Go to Settings → WLED Controls to access the WLED interface
     - Make sure your GLORB is [connected to WiFi](/setup)
-2. (Optional) Navigate to Config → Usermods
+2. (Optional) Go to Config → Usermods
     - Disable the Bluetooth Control module and press Save
-3. Navigate to Config → Sync Interfaces
-    - Select your DMX settings and press Save (see below for more details)
+3. Go to Config → Sync Interfaces
+    - Choose your DMX settings and press Save (see below)
 4. Reboot the GLORB
 5. Enter the IP address of your GLORB in your DMX software
-    - iOS: Find your IP in Settings → Info
-    - Android: Find your IP on the device screen in WLED Native
+    - Find your IP in the SNRGY app under Settings → Info
 
 ## DMX Channel Mapping
 
 WLED supports several DMX modes that can be selected in the Sync Interfaces settings. Below is a summary of the [WLED DMX Documentation](https://kno.wled.ge/interfaces/e1.31-dmx/). 
 
-> **Important:** DO NOT disable WiFi sleep as recommended in the WLED documentation. Instead, follow the instructions above to disable the Bluetooth module.
+> **Important:** Do not disable WiFi sleep, even though the WLED documentation recommends it. Disable the Bluetooth module instead, as described above.
 
-> **Note:** The GLORB animations have Effect Mode IDs starting from 187
+> **Note:** The GLORB animations have Effect Mode IDs starting from 187.
 
 ### Single RGB (3 channels)
 All LEDs are set to the same color:
@@ -44,7 +43,7 @@ All LEDs are set to the same color:
 - Channel 3: Blue
 
 ### Single DRGB (4 channels)
-All LEDs set to same color with master dimmer:
+All LEDs are set to the same color, with a master dimmer:
 - Channel 1: Master Dimmer
 - Channel 2: Red
 - Channel 3: Green
@@ -63,20 +62,20 @@ Control WLED effects via DMX:
 - Channel 13-15: Tertiary Color (RGB)
 
 ### Multiple RGB (most common)
-3 channels per LED in sequence:
+Three channels per LED, in sequence:
 - LED 1: Red, Green, Blue
 - LED 2: Red, Green, Blue
-- etc...
+- and so on
 
-This is the recommended mode for most DMX software like xLights and LedFx.
+This is the recommended mode for most DMX software, such as xLights and LedFx.
 
 ### WLED Documentation
 
-For more detailed information and further options, visit the [WLED DMX Documentation](https://kno.wled.ge/interfaces/e1.31-dmx/). 
+For more detail and further options, see the [WLED DMX Documentation](https://kno.wled.ge/interfaces/e1.31-dmx/). 
 
 ## GLORB LED Map
 
-The GLORB is configured as a 6x20 matrix with 120 addressable LEDs, running from left to right. However, only 80 of these LEDs are physically present - the rest are "virtual" LEDs used for mapping purposes.
+The GLORB is configured as a 6x20 matrix with 120 addressable LEDs, running from left to right. Only 80 of these LEDs physically exist. The rest are "virtual" LEDs used for mapping.
 
 ![GLORB LED Map](/assets/images/ledmap.png)
 
@@ -86,4 +85,4 @@ When using DMX control with Multiple RGB mode, keep in mind:
 - LEDs are addressed sequentially from left to right
 - Not all LED positions are active (see map above)
 
-For optimal control, configure your DMX software to match this 6x20 matrix layout. The LED map above shows which positions are active (blue) and inactive (black).
+For best results, set up your DMX software to match this 6x20 matrix layout. The LED map above shows which positions are active (blue) and inactive (black).

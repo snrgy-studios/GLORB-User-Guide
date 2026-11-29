@@ -10,29 +10,35 @@ title: Audio Reactivity Guide
 # Audio Reactivity Guide
 
 ## Overview
-Your GLORB has a built-in microphone that allows it to react to sound in real-time. This feature works with specific animations that are designed to be audio-reactive.
+Your GLORB has a built-in microphone that lets it react to sound in real time. This works with animations designed to be audio-reactive.
 
-Currently, these GLORB animations support audio reactivity:
+These GLORB animations currently react to sound:
 - Colorwaves
 - Swirl
+- Colorloop (firmware 0.14.4-1.3 or later)
+- Running (firmware 0.14.4-1.3 or later)
 
-We're actively developing more audio-reactive animations that will be available in future updates!
+Other animations do not react to sound, so pick one of these first. If you don't see Colorloop or Running reacting, [update the firmware](/firmware).
+
+For a clear reaction, place the GLORB near the speaker and turn the volume up a little. To check that it works, stop the music: the animation should calm down within a few seconds.
+
+More audio-reactive animations are coming in future updates!
 
 > **Note:** We're aware of an issue where the Swirl effect occasionally stops responding to audio. As a temporary solution, we've added a "regular" non-reactive Swirl mode in the [latest firmware version](/firmware). A full fix is coming soon.
 
 ## Additional Audio-Reactive Effects
 
-The WLED interface (see [WLED Controls Guide](/info/wled-controls)) offers many more audio-reactive effects beyond the GLORB-optimized ones. You can find these by:
-1. Looking for the musical note (♪) icon next to effect names
-2. Using the audio-reactive filter in the effects list
+The WLED interface (see [WLED Controls Guide](/info/wled-controls)) has many more audio-reactive effects than the GLORB-optimized ones. To find them:
+1. Look for the musical note (♪) icon next to the effect name
+2. Use the audio-reactive filter in the effects list
 
-While these effects work, they haven't been specifically optimized for GLORB's spherical shape yet.
+These effects work, but they are not yet optimized for the GLORB's spherical shape.
 
 ## Adjusting Audio Settings
 
-If the audio reactivity isn't working as expected, you can go to **Settings → WLED Controls → Config → Usermods → AudioReactive** and adjust the following settings as needed. 
+If audio reactivity isn't working as expected, go to **Settings → WLED Controls → Config → Usermods → AudioReactive** and adjust the settings below. 
 
-> **Note:** These settings affect all audio-reactive animations globally, but individual animations may interpret and use these settings differently. 
+> **Note:** These settings apply to all audio-reactive animations, but each animation may respond to them differently. 
 
 ### Config
 
@@ -53,11 +59,11 @@ If the audio reactivity isn't working as expected, you can go to **Settings → 
 - Keep this switched ON.
 
 **Rise** – How fast the lights respond to new sounds (recommended: 50–100 ms).
-- Lower = snappier
+- Lower = snappier.
 - Higher = smoother.
 
 **Fall** – How long the lights take to fade after a sound (recommended: 800–1500 ms).
-- Lower = quick fade
+- Lower = quick fade.
 - Higher = lingering trails.
 
 ### Frequency
@@ -74,7 +80,7 @@ If the audio reactivity isn't working as expected, you can go to **Settings → 
 
 ## Audio Sync Feature
 
-You can synchronize multiple GLORBs to react to the same audio source! Only one GLORB needs to have its microphone active - it will send the audio data to other GLORBs on your network.
+You can synchronize multiple GLORBs to react to the same audio source! Only one GLORB needs an active microphone. It sends the audio data to the other GLORBs on your network.
 
 ### Setting Up Audio Sync
 

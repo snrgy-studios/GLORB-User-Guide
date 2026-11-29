@@ -20,6 +20,8 @@ Most issues don't require opening the GLORB.
 - **A panel is loose or misaligned:** [Fix a Loose Panel](#how-to-fix-a-loose-panel). No opening needed.
 - **One LED is lit but dimmer than the rest:** [Fix a Loose LED](#how-to-fix-a-loose-led). Requires opening the GLORB, so contact support first.
 - **One LED is completely dark:** it has most likely failed rather than come loose. [Contact support](mailto:support@glorb.me) instead of opening the GLORB.
+- **A whole section or several triangles are dark:** this is usually a settings problem, not a hardware fault. See [Part of the GLORB Is Dark](/troubleshooting#part-of-the-glorb-is-dark). No opening needed.
+- **The USB-C plug or cable is broken:** see [Power and Cable](/troubleshooting#power-and-cable).
 - **The GLORB doesn't start:** follow the [Troubleshooting Guide](/troubleshooting#glorb-does-not-start). If that doesn't help, [contact support](mailto:support@glorb.me).
 
 ## What You'll Need
@@ -38,6 +40,12 @@ Works for both fully loose and slightly misaligned panels. Each panel edge has o
 1. Gently pry open a small gap between the triangular parts with the spatula, and lift the part slightly to make room for the panel.
 2. While holding the part up, snap the corner (and edge, if loose) into place, then slide the spatula out.
 3. Repeat for the remaining corners.
+
+Good to know:
+
+- Panels are held in place by tabs only. There is no adhesive, so do not glue or tape them.
+- If a panel will not snap in after a few attempts, or other panels pop out while you work, stop rather than force it. Email [support@glorb.me](mailto:support@glorb.me) with a photo and your order number.
+- If your GLORB arrived with loose panels, tell us in the email so we can sort it out under warranty.
 
 ## How to Open the GLORB
 

@@ -9,9 +9,9 @@ title: WLED Sync Guide
 
 # Understanding WLED Sync
 
-The sync feature allows multiple GLORBs on the same network to synchronize their colors and effects. When enabled, changes made to one GLORB automatically apply to all other GLORBs on the network.
+Sync lets multiple GLORBs on the same network share colors and effects. When it is enabled, a change made on one GLORB is applied to all the others.
 
-> **Note:** Sync only affects triggered state changes - patterns still generate independently on each device.
+> **Note:** Sync passes on the changes you make, such as a new effect or color. Each GLORB still generates its pattern on its own.
 
 ## How It Works
 
@@ -22,22 +22,22 @@ GLORBs communicate using UDP messages to share updates about:
 
 ## Sync Settings
 
-Find more detailed sync settings in Settings → WLED Controls → Config → Sync Interfaces. Remember to restart your GLORB after making any changes.
+Detailed sync settings are under Settings → WLED Controls → Config → Sync Interfaces. Restart your GLORB after changing them.
 
 ### Sync Groups
 
 Create independent clusters of GLORBs using sync groups. Assign each device a group number (1-8) to control which GLORBs sync together.
 
-Each device can be configured as:
+Each GLORB can be set to:
 - **Send & Receive:** Broadcasts and responds to updates (default)
 - **Receive Only:** Only listens for updates
 - **Send Only:** Only broadcasts changes
 
 ### Important Settings
-- **Send notifications on direct change:** Controls default sync state after reboot
-- **UDP packet retransmissions:** Adjust how many packets are sent to the other devices
-  - Higher (3-5): More reliable but uses more bandwidth
-  - Lower (0-2): Faster but risk of packets getting lost 
+- **Send notifications on direct change:** Sets whether sync is on by default after a reboot
+- **UDP packet retransmissions:** How many times each update is sent to the other devices
+  - Higher (3-5): More reliable, but uses more bandwidth
+  - Lower (0-2): Faster, but updates can get lost 
 
 <div class="img-center">
     <img src="/assets/images/sync_setup.jpeg" alt="WLED Sync Settings">
@@ -46,10 +46,10 @@ Each device can be configured as:
 ## Troubleshooting
 
 If sync isn't working properly:
-- Confirm all devices share the same network
-- Try toggling sync off and on
-- Restart the app and devices
+- Make sure all GLORBs are on the same network
+- Turn sync off and on again
+- Restart the app and the GLORBs
 - Increase UDP retransmissions if sync is unreliable
-- Verify router supports network broadcast traffic
+- Check that your router allows broadcast traffic between devices
 
-> **Remember:** Stable network connections provide the best sync performance.
+> **Remember:** Sync works best on a stable network.

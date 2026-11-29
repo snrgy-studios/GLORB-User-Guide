@@ -15,7 +15,7 @@ title: Initial Setup
 <div class="platform-card">
     <h3>📱 Using SNRGY App</h3>
     <ol>
-        <li>Open the <a href="https://apps.apple.com/us/app/snrgy/id6587549578">SNRGY app</a> and select your device on the start screen</li>
+        <li>Open the SNRGY app (<a href="https://apps.apple.com/us/app/snrgy/id6587549578">iOS</a> or <a href="https://play.google.com/store/apps/details?id=com.snrgy.studio&pli=1">Android</a>) and select your device on the start screen</li>
         <li>Go to Modes → Connect to WiFi</li>
         <li>Wait for the WiFi scan to complete</li>
         <li>Choose your network and enter your password</li>
@@ -27,7 +27,7 @@ title: Initial Setup
 <div class="platform-card">
     <h3>🤖 Using WLED</h3>
     <ol>
-        <li>When powered on, your GLORB creates its own WiFi access point (AP)</li>
+        <li>Plug in your GLORB. It creates its own WiFi access point (AP)</li>
         <li>Connect to <code>WLED-AP</code> (or <code>GLORB-AP</code>) in your WiFi list
             <ul>
                 <li>Password: <code>wled1234</code> (or <code>glorb1234</code>) if prompted</li>
@@ -40,9 +40,9 @@ title: Initial Setup
             </ul>
             <div class="img-center"><img src="/assets/images/wled-welcome.png" alt="WLED Welcome Screen"></div>
         </li>
-        <li>Enter your network name (SSID) and password under "Connect to existing network". Press "Save & Connect" and go back to your home network.
+        <li>Enter your network name (SSID) and password under "Connect to existing network". Press "Save & Connect", then reconnect your phone or computer to your home network.
             <ul>
-                <li>NOTE: Leave everything else as is, especially do not touch the WiFi sleep settings!</li>
+                <li>Leave all other settings as they are, especially the WiFi sleep settings</li>
             </ul>
             <div class="img-center"><img src="/assets/images/wled-wifi.png" alt="WLED WiFi Settings"></div>
         </li>
@@ -57,21 +57,32 @@ title: Initial Setup
     <ol>
         <li>Restart the SNRGY app</li>
         <li>Select your device and go to Settings (⚙️)</li>
-        <li>Check for an IP address in info section
+        <li>Look for an IP address in the info section
             <ul>
-                <li>IP address listed → successful connection</li>
-                <li>No IP address → retry connection process</li>
+                <li>IP address listed: the GLORB is connected</li>
+                <li>No IP address: repeat the connection steps</li>
             </ul>
         </li>
     </ol>
+    <p>Once connected, you can also open the GLORB in a browser at <code>http://[IP_ADDRESS]</code>, or find it in the <a href="https://play.google.com/store/apps/details?id=ca.cgagnier.wlednativeandroid&hl=en">WLED Native app</a>.</p>
 </div>
 
+## Changing WiFi Network
+
 <div class="platform-card">
-    <h3>🤖 Using WLED Native App</h3>
-    <ol>
-        <li>Your GLORB device should appear in the <a href="https://play.google.com/store/apps/details?id=ca.cgagnier.wlednativeandroid&hl=en">WLED Native app</a> with a listed IP address</li>
-        <li>You can also access it through your browser at <code>http://[IP_ADDRESS]</code></li>
-    </ol>
+    <h3>🔁 New Router, New Password or New Home</h3>
+    <ul>
+        <li><strong>Using the SNRGY app:</strong> connect over Bluetooth and repeat the steps under <a href="#bluetooth">Bluetooth</a> to choose the new network</li>
+        <li><strong>Without the app:</strong>
+            <ol>
+                <li>Unplug the GLORB, wait a few seconds and plug it back in</li>
+                <li>When the GLORB cannot reach its old network, it opens its own access point again. Look for <code>WLED-AP</code> (or <code>GLORB-AP</code>) in your WiFi list</li>
+                <li>Follow the steps under <a href="#glorb-access-point">GLORB Access Point</a> to enter the new network name and password</li>
+            </ol>
+        </li>
+        <li>If the old network is still available, you can also switch networks in WLED Controls → Config → WiFi Setup</li>
+    </ul>
+    <p>Smart home integrations may need to be set up again after the GLORB joins a new network.</p>
 </div>
 
 ## Troubleshooting Connection Issues
@@ -79,10 +90,10 @@ title: Initial Setup
 <div class="platform-card">
     <h3>⚠️ Common Issues</h3>
     <ul>
-        <li>Make sure you have Bluetooth enabled (iOS)</li>
-        <li>Try restarting your GLORB and/or the app</li>
+        <li>Make sure you have Bluetooth enabled</li>
+        <li>Restart your GLORB, the app, or both</li>
         <li>Check that your WiFi password is correct</li>
-        <li>Ensure your network is 2.4GHz (5GHz networks are not supported)</li>
+        <li>Make sure your network is 2.4GHz (5GHz networks are not supported)</li>
         <li>See our full <a href="/troubleshooting#connection-issues">troubleshooting guide</a></li>
     </ul>
 </div> 

@@ -2,39 +2,68 @@
 ---
 
 @import "{{ site.theme }}";
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+// Brand typeface, served from the GLORB website so both sites stay in step
+@font-face {
+    font-family: "Montreal";
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+    src: url("https://www.glorb.me/fonts/NeueMontreal-Light_1.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Montreal";
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+    src: url("https://www.glorb.me/fonts/NeueMontreal-Regular_1.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Montreal";
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+    src: url("https://www.glorb.me/fonts/NeueMontreal-Bold.woff2") format("woff2");
+}
 
 :root {
     // Base colors
-    --color-bg: #000000;
-    --color-text: #ffffff;
-    --color-border: #333333;
-    --color-code-bg: #111111;
-    
+    --color-bg: #ffffff;
+    --color-text: #000000;
+    --color-border: #c9c9c9;
+    --color-code-bg: rgba(0, 0, 0, 0.07);
+    --color-code-text: #111111;
+
     // Semantic colors
-    --color-card-bg: #111111;
-    --color-hover: #999999;
-    --color-border-hover: #666666;
-    --color-muted: #999999;
-    
+    --color-surface: #f4f4f4;
+    --color-hover: #6b6b6b;
+    --color-border-hover: #000000;
+    --color-muted: #6b6b6b;
+    --color-soft: #333333;
+
     // Spacing
     --spacing-xs: 8px;
     --spacing-sm: 16px;
     --spacing-md: 24px;
     --spacing-lg: 32px;
     --spacing-xl: 40px;
-    
+
     // Border radius
-    --radius-sm: 6px;
-    --radius-md: 8px;
+    --radius-sm: 5px;
+    --radius-md: 10px;
 }
 
 // Reset and base styles
 body {
-    font-family: 'Inter', 'Arial', sans-serif;
+    font-family: "Montreal", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
     background-color: var(--color-bg);
     color: var(--color-text);
     line-height: 1.5;
+    letter-spacing: -0.005em;
     margin: 0;
     padding: 0 clamp(16px, 4vw, 20px);
 }
@@ -46,15 +75,98 @@ body {
 }
 
 // Main layout
+// Typography, links, notes and tables are scoped to .main-content so they
+// override the theme's own .main-content rules.
 .main-content {
-    max-width: 800px;
+    max-width: 760px;
     margin: 0 auto;
     padding: 4rem 0;
-    
+
     h1, h2, h3, h4, h5, h6 {
         color: var(--color-text) !important;
     }
-    
+
+    h1 {
+        font-size: clamp(30px, 5vw, 46px);
+        font-weight: 400;
+        letter-spacing: -0.02em;
+        line-height: 1.15;
+        text-align: center;
+        margin: 1.5rem 0 3rem;
+    }
+
+    h2 {
+        font-size: clamp(22px, 4vw, 26px);
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+        margin: 3.5rem 0 1rem;
+    }
+
+    h3 {
+        font-size: clamp(18px, 3.5vw, 21px);
+        font-weight: 400;
+        letter-spacing: -0.01em;
+        margin: 2rem 0 0.75rem;
+    }
+
+    h4 {
+        font-size: 1rem;
+        font-weight: 700;
+        margin: 1.5rem 0 0.5rem;
+    }
+
+    a {
+        color: var(--color-text);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+        text-decoration-color: rgba(0, 0, 0, 0.4);
+        transition: text-decoration-color 0.15s;
+
+        &:hover {
+            text-decoration-color: var(--color-text);
+        }
+    }
+
+    // Notes (markdown blockquotes)
+    blockquote {
+        margin: 1.5rem 0;
+        padding: 16px 20px;
+        color: var(--color-soft);
+        background-color: var(--color-surface);
+        border: 0;
+        border-radius: var(--radius-md);
+    }
+
+    table {
+        display: table;
+        width: 100%;
+        border-collapse: collapse;
+        margin: 1.25rem 0;
+
+        th, td {
+            border: 0;
+            border-bottom: 1px solid var(--color-border);
+            text-align: left;
+            padding: 0.6rem 0.75rem 0.6rem 0;
+        }
+
+        th {
+            color: var(--color-muted);
+            font-weight: 700;
+            font-size: 0.85em;
+        }
+    }
+
+    code {
+        color: var(--color-code-text);
+        background-color: var(--color-code-bg);
+        padding: 0.15em 0.4em;
+        border-radius: var(--radius-sm);
+        font-size: 0.9em;
+    }
+
     .banner {
         width: 100%;
         max-width: 800px;
@@ -66,106 +178,62 @@ body {
     .content-container {
         max-width: 600px;
         margin: 0 auto;
-        background-color: var(--color-card-bg);
+        background-color: var(--color-surface);
         border-radius: var(--radius-md);
         padding: var(--spacing-lg);
     }
 }
 
-// Typography
-h1 {
-    font-size: clamp(22px, 6vw, 32px);
-    margin-bottom: clamp(20px, 5vw, 32px);
-    font-weight: 700;
-    text-align: center;
-}
-
-h2 {
-    font-size: clamp(16px, 4vw, 20px);
-    margin: clamp(28px, 6vw, 40px) 0 clamp(14px, 4vw, 20px);
-    text-transform: uppercase;
-    font-weight: 600;
-    padding-bottom: var(--spacing-xs);
-    border-bottom: 1px solid var(--color-border);
-    text-align: center;
-}
-
-h3 {
-    font-size: clamp(14px, 3.5vw, 18px);
-    text-transform: uppercase;
-    font-weight: 600;
-    margin: clamp(16px, 4vw, 24px) 0 clamp(10px, 3vw, 16px);
-}
-
-// Links
-a {
-    color: var(--color-text);
-    text-decoration: underline;
-    
-    &:hover { 
-        color: var(--color-hover); 
-    }
-}
-
-// Cards
+// Cards: sections separated by a hairline, as on the GLORB website
 .quick-links {
-    max-width: 600px;
     margin: 2rem auto;
     display: flex;
     flex-direction: column;
     gap: 1rem;
 }
 
-.link-card, 
+.link-card,
 .platform-card {
-    background-color: var(--color-card-bg);
-    border-radius: var(--radius-md);
-    padding: var(--spacing-md);
-    h3 {
-        margin: 0 0 1rem;
-    }
+    border-top: 1px solid var(--color-border);
+    padding: 22px 0 8px;
+}
+
+.main-content .link-card h3,
+.main-content .platform-card h3 {
+    margin: 0 0 0.9rem;
 }
 
 // Navigation
 .back-nav {
     text-align: left;
-    
+
     a {
         display: inline-block;
         margin: 0 0 2rem;
-        padding: var(--spacing-xs) var(--spacing-sm);
         color: var(--color-muted);
         text-decoration: none;
-        border: 1px solid var(--color-border);
-        border-radius: var(--radius-sm);
-        
+        text-transform: uppercase;
+        font-size: 0.85rem;
+        letter-spacing: 0.02em;
+
         &:hover {
             color: var(--color-text);
-            border-color: var(--color-border-hover);
         }
     }
 }
 
-// Code and lists
-code {
-    background-color: var(--color-code-bg);
-    padding: 0.2em 0.4em;
-    border-radius: var(--radius-sm);
-    font-size: 0.9em;
-}
-
+// Lists
 ol, ul {
     padding-left: var(--spacing-md);
-    
+
     li {
         margin: var(--spacing-xs) 0;
         line-height: 1.4;
-        
+
         &::marker {
-            color: var(--color-text);
-            font-weight: bold;
+            color: var(--color-muted);
         }
-        
+
         // Nested lists spacing
         ul, ol {
             margin: var(--spacing-xs) 0 !important;
@@ -174,32 +242,32 @@ ol, ul {
 }
 
 // Cards with lists
-.link-card ul, 
+.link-card ul,
 .link-card ol,
-.platform-card ul, 
+.platform-card ul,
 .platform-card ol {
     padding-left: 20px;
 }
 
-// Modal
+// Modal (video overlay stays dark)
 .modal {
     display: none;
     position: fixed;
     z-index: 1000;
     inset: 0;
     background-color: rgba(0, 0, 0, 0.9);
-    
+
     &.active {
         display: flex;
         justify-content: center;
         align-items: center;
     }
-    
+
     .modal-content {
         position: relative;
         width: 95%;
         max-width: 1000px;
-        
+
         video {
             width: 100%;
             border-radius: var(--radius-md);
@@ -207,24 +275,24 @@ ol, ul {
             object-fit: contain;
         }
     }
-    
+
     &.phone-video .modal-content {
         max-width: 500px;
     }
-    
+
     .close-modal {
         position: absolute;
         top: -40px;
         right: 0;
-        color: var(--color-text);
+        color: #ffffff;
         font-size: 24px;
         cursor: pointer;
         background: none;
         border: none;
         padding: var(--spacing-xs);
-        
+
         &:hover {
-            color: var(--color-hover);
+            color: #bbbbbb;
         }
     }
 }
@@ -268,21 +336,24 @@ ol, ul {
     }
 }
 
-// Expandable sections (details/summary)
+// Expandable sections (details/summary): divider rows, as in the website FAQ
 details.expandable-section {
+    border-bottom: 1px solid var(--color-border);
+
     summary {
         cursor: pointer;
-        transition: background-color 0.3s ease;
-        padding: 10px;
-        border-radius: var(--radius-sm);
+        padding: 20px 0;
 
-        &:hover {
-            background-color: #1a1a1a;
+        &:hover h2 {
+            color: var(--color-hover) !important;
         }
 
         h2 {
             margin: 0;
             display: inline;
+            font-size: clamp(18px, 3.5vw, 21px);
+            font-weight: 400;
+            letter-spacing: -0.01em;
         }
     }
 }
@@ -352,13 +423,12 @@ details.expandable-section {
 
 // Responsive
 @media (max-width: 600px) {
-    .main-content { 
-        padding: 2rem 0; 
-        
+    .main-content {
+        padding: 2rem 0;
+
         .banner {
             width: calc(100% + 2 * clamp(16px, 4vw, 20px));
             margin: calc(-20vw) calc(-1 * clamp(16px, 4vw, 20px)) calc(-20vw);
         }
     }
 }
- 

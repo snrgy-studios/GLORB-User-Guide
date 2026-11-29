@@ -14,11 +14,7 @@ title: GLORB User Guide
         <h3>📱 Mobile Apps</h3>
         <ul>
             <li><a href="https://apps.apple.com/us/app/snrgy/id6587549578">SNRGY App for iOS</a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=com.snrgy.studio&pli=1">SNRGY App for Android</a>
-                <ul>
-                    <li><a href="/info/android-app">Android App Guide</a> - Features & limitations</li>
-                </ul>
-            </li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.snrgy.studio&pli=1">SNRGY App for Android</a></li>
             <li><a href="https://play.google.com/store/apps/details?id=ca.cgagnier.wlednativeandroid&hl=en">WLED Native App</a>
                 <ul>
                     <li><a href="/info/wled-controls">WLED Controls Guide</a> - Additional settings & features</li>
@@ -54,7 +50,7 @@ title: GLORB User Guide
         <h3>📚 Feature Guides</h3>
         <ul>
             <li><a href="/guides/dmx">DMX Control</a> - Use your GLORB with DMX</li>
-            <li><a href="/guides/smart-home">Smart Home Integrations</a> - Alexa, HomeKit, Philips Hue & more</li>
+            <li><a href="/guides/smart-home">Smart Home Integrations</a> - Home Assistant, HomeKit, Alexa, Philips Hue & more</li>
         </ul>
     </div>
     

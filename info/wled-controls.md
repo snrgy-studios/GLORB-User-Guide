@@ -11,25 +11,29 @@ title: WLED Controls Guide
 
 ## Overview
 
-The GLORB is powered by [WLED](https://kno.wled.ge/), an open source lighting control system. While WLED includes many built-in effects designed for LED strips and flat panels, we've adapted a selection of these effects specifically for the GLORB's unique spherical shape. This ensures the lighting patterns flow smoothly across the curved surface.
+The GLORB is powered by [WLED](https://kno.wled.ge/), an open source lighting control system. WLED's built-in effects are designed for LED strips and flat panels, so we've adapted a selection of them for the GLORB's spherical shape. This lets the patterns flow smoothly across the curved surface.
 
-The SNRGY app shows you our customized effects, but you can also access WLED's complete collection of effects through its interface if you want to experiment with more options!
+## Where Are All the Effects?
+
+- The SNRGY app shows the effects we have made or adapted for the GLORB's shape. This is a smaller set than the full WLED collection.
+- WLED's full collection of 180+ effects is under **Settings → WLED Controls → Effects**. Many of them are designed for LED strips and may look different on a sphere.
+- There is no community library in the app at the moment. To share your own presets with someone, [back up your presets](/troubleshooting#backup-and-restore-presets) and send them the `presets.json` file, which they can restore on their GLORB.
 
 ## WLED Controls
 
-WLED provides a web interface that gives you access to additional settings and controls beyond what's available in the GLORB app. Here's how to access it:
+WLED's web interface gives you settings and controls beyond those in the SNRGY app. To open it:
 
 1. Open the SNRGY app and select your device
 2. Go to Settings → WLED Controls
 3. You'll see tabs for Colors, Effects, and Presets at the bottom of the page
 4. Select "Config" to see all available settings
 
-Below you'll find a list of the most important settings you can adjust. For best results, we recommend leaving any settings not mentioned here at their default values.
+The most important settings are listed below. We recommend leaving any setting not mentioned here at its default value.
 
 ### WiFi Setup
 Configure your GLORB's network settings:
-- Change WiFi network name and password
-- Configure a static IP address if needed
+- Change the WiFi network name and password
+- Set a static IP address if needed
 
 > **Important:** Leave the WiFi sleep settings unchanged, as they are required for Bluetooth functionality.
 
@@ -68,5 +72,5 @@ Advanced settings:
 Manage your device:
 - Reset to factory settings if needed (see [Factory Reset Instructions](/troubleshooting#factory-reset-instructions))
 - Update firmware manually (see [Firmware Updates](/firmware#web-installer))
-- Backup and restore your presets (see [Backup and Restore Presets](/troubleshooting#backup-and-restore-presets))
+- Back up and restore your presets (see [Backup and Restore Presets](/troubleshooting#backup-and-restore-presets))
 
