@@ -3,7 +3,7 @@ layout: default
 title: GLORB User Guide
 ---
 
-<img src="assets/images/banner.png" alt="GLORB" class="banner">
+<img src="assets/images/banner-light.png" alt="GLORB" class="banner">
 
 # Welcome to the GLORB User Guide!
 
