@@ -25,8 +25,8 @@ See our [Release Notes](/releases) for details on the latest improvements and fi
 
 ### Loose Panels
 - Caused during shipping
-- Inform us on our [support email](mailto:support@glorb.me) before attempting a repair, as self-initiated repairs may void your warranty
-- See the [Repair Guide](/guides/repair#how-to-fix-a-loose-panel) for instructions on how to reattach panels
+- Panels can be reattached without opening the GLORB. See the [Repair Guide](/guides/repair#how-to-fix-a-loose-panel) for instructions
+- If you are unsure, contact us on our [support email](mailto:support@glorb.me) first
 
 ### Dead LEDs
 - Can be caused by faulty LEDs or assembly error
