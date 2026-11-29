@@ -45,7 +45,7 @@ Good to know:
 
 - Panels are held in place by tabs only. There is no adhesive, so do not glue or tape them.
 - If a panel will not snap in after a few attempts, or other panels pop out while you work, stop rather than force it. Email [support@glorb.me](mailto:support@glorb.me) with a photo and your order number.
-- If your GLORB arrived with loose panels, tell us in the email so we can sort it out under warranty.
+- If your GLORB arrived with loose panels, tell us in the email and we will work with you to resolve it.
 
 ## How to Open the GLORB
 
