@@ -78,6 +78,7 @@ With this setting the GLORB also stays off when you plug it in or switch it on a
 
 ### GLORB Flickers/Freezes/Crashes
 - The power supply may be faulty. Try another one with the same specs (5V/3A)
+- If you use a USB-C extension cable, remove it and plug the GLORB straight into the power adapter. See [USB-C Extension Cables](#usb-c-extension-cables)
 - [Update the firmware](/firmware) and check the [Release Notes](/releases) for known issues
 - Turn off smart home integrations and sync to see whether the issue goes away
 
@@ -87,7 +88,12 @@ With this setting the GLORB also stays off when you plug it in or switch it on a
 - The GLORB is powered through its USB-C cable and needs a 5V/3A supply
 - It has no built-in battery, so it must stay plugged in while in use
 - Any USB-C adapter, power strip or power bank that delivers 5V/3A will work. A weaker supply can cause flickering, freezing or a GLORB that won't start
-- You can switch the GLORB on and off with a wall switch or smart plug. It turns on when it gets power unless you have changed the [boot setting](/info/wled-controls#led-preferences)
+- You can switch the GLORB on and off with a wall switch or smart plug. It turns on when it gets power unless you have changed the [boot setting](/info/wled-controls#led-preferences). To power it from a ceiling outlet, see [Ceiling Mounting](/guides/ceiling-mount)
+
+### USB-C Extension Cables
+- Avoid USB-C extension cables. They lower the voltage that reaches the GLORB, which can cause flickering, colors that look off at high brightness, freezing and random restarts
+- If you need more reach, keep the power adapter close to the GLORB and use a regular mains extension cord to the adapter
+- If you must use a USB-C extension, choose a short one (about 1 m / 3 ft or less) that is rated for at least 3A
 
 ### The Included Power Adapter Doesn't Work
 - Test the GLORB with another 5V/3A adapter to confirm the adapter is the problem

@@ -49,6 +49,7 @@ title: GLORB User Guide
     <div class="link-card">
         <h3>📚 Feature Guides</h3>
         <ul>
+            <li><a href="/guides/ceiling-mount">Ceiling Mounting</a> - Hang your GLORB and power it from the ceiling</li>
             <li><a href="/guides/dmx">DMX Control</a> - Use your GLORB with DMX</li>
             <li><a href="/guides/smart-home">Smart Home Integrations</a> - Home Assistant, HomeKit, Alexa, Philips Hue & more</li>
         </ul>
