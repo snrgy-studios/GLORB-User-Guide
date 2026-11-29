@@ -101,7 +101,9 @@ With this setting the GLORB also stays off when you plug it in or switch it on a
 
 ### Broken USB-C Plug or Cable
 - The cable is attached to the electronics inside the GLORB and cannot be unplugged and swapped
-- A broken USB-C plug at the end of the cable can be replaced by soldering on a new one
+- A broken USB-C plug at the end of the cable can be replaced. There are two options:
+  - **Phone repair shop:** a local repair shop can usually cut the cable and solder on a new connector for you
+  - **Do it yourself:** cut the cable and fit a solderless USB-C terminal connector, which clamps onto the wires without soldering
 - Damage that happens after delivery is not covered by the warranty, but contact [support](mailto:support@glorb.me) with a photo and we will advise on the repair
 
 ## App Features
